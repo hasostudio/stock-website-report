@@ -1,16 +1,21 @@
 import { defineConfig } from 'vite'
+import { resolve } from 'path'
+import { fileURLToPath } from 'url'
+import localesPlugin from './plugins/seo-locales.js'
 
-// NOTE: base must be either:
-//   - '/stock-website-report/'  for GitHub Pages at that path (current)
-//   - './'                       for relative paths (works everywhere: file://, any host)
-//
-// When changing base, also update the "Deploy to GitHub Pages" badge URL
-// in README.md if needed. The deploy.yml workflow uses dist/ directly
-// and does not depend on this base value.
+const __dirname = fileURLToPath(new URL('.', import.meta.url))
+
+// Cloudflare Pages deployment — set base to '/' for lstock.org
 export default defineConfig({
-  base: '/stock-website-report/',
+  base: '/',
+  plugins: [localesPlugin()],
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
+  },
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, 'src'),
+    },
   },
 })
