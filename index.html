@@ -54,7 +54,7 @@
 
   <div class="ticker-wrap">
     <div class="container">
-      <!-- TradingView Widget BEGIN: Ticker Tape -->
+      <!-- TradingView Widget BEGIN: Ticker Tape with Commodities -->
       <div class="tradingview-widget-container">
         <div class="tradingview-widget-container__widget"></div>
         <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
@@ -69,11 +69,12 @@
             { "description": "韓國 KOSPI", "proName": "INDEX:KSIC" },
             { "description": "台灣加權", "proName": "INDEX:TAIEX" },
             { "description": "黃金", "proName": "TVC:GOLD" },
-            { "description": "WTI 原油", "proName": "TVC:USOIL" }
+            { "description": "白銀", "proName": "TVC:SILVER" },
+            { "description": "WTI原油", "proName": "TVC:USOIL" }
           ],
           "showSymbolLogo": true,
           "isTransparent": true,
-          "displayMode": "compact",
+          "displayMode": "adaptive",
           "colorTheme": "light",
           "locale": "zh_TW"
         }
@@ -139,37 +140,6 @@
               ]
             }
             </script>
-          </div>
-        </div>
-      </article>
-
-      <!-- Right: 焦點圖表 - Futures (Priority by Language) -->
-      <article class="card">
-        <div class="card-header">
-          <h2 data-i18n="futures.title">期貨行情</h2>
-          <span data-i18n="futures.subtitle">主要交易所期貨</span>
-        </div>
-        <div class="widget-box tall">
-          <div id="futures-widget">
-            <!-- Default futures widget (zh-TW priority: TAIEX, KOSPI, NI225, ES) -->
-            <div class="futures-iframe-grid">
-              <!-- TAIEX Futures -->
-              <div class="futures-iframe-item">
-                <iframe src="https://www.tradingview.com/widget/advanced-chart/?symbol=INDEX%3ATAIEX&locale=zh_TW" frameborder="0" allowfullscreen></iframe>
-              </div>
-              <!-- KOSPI Futures -->
-              <div class="futures-iframe-item">
-                <iframe src="https://www.tradingview.com/widget/advanced-chart/?symbol=INDEX%3AKSIC&locale=zh_TW" frameborder="0" allowfullscreen></iframe>
-              </div>
-              <!-- Nikkei 225 -->
-              <div class="futures-iframe-item">
-                <iframe src="https://www.tradingview.com/widget/advanced-chart/?symbol=INDEX%3ANYK&locale=zh_TW" frameborder="0" allowfullscreen></iframe>
-              </div>
-              <!-- S&P 500 -->
-              <div class="futures-iframe-item">
-                <iframe src="https://www.tradingview.com/widget/advanced-chart/?symbol=FOREXCOM%3ASPXUSD&locale=zh_TW" frameborder="0" allowfullscreen></iframe>
-              </div>
-            </div>
           </div>
         </div>
       </article>
