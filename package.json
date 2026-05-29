@@ -1,0 +1,17 @@
+{
+  "name": "stock-website-report",
+  "version": "1.0.0",
+  "description": "Stock market report website with multi-language support",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["stock", "report", "trading"],
+  "author": "Haso Studio",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.0.14"
+  }
+}
