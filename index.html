@@ -1,13 +1,403 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stock Website Report</title>
-  <link rel="stylesheet" href="/styles.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>國際股市總覽｜TradingView Widgets</title>
+  <meta name="description" content="使用 TradingView 免費 Widgets 製作的國際股市、外匯、商品與指數總覽頁。" />
+  <link rel="stylesheet" href="/src/css/styles.css" />
+  <script type="module" src="/src/main.js"></script>
 </head>
 <body>
-  <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
+  <div class="topbar">
+    <div class="container">
+      <header>
+        <div class="brand">
+          <h1>國際股市總覽</h1>
+          <p>全球主要指數、外匯、商品與加密貨幣</p>
+        </div>
+        <div class="pill">行情延遲 15 分鐘 · 僅供參考</div>
+      </header>
+    </div>
+  </div>
+
+  <div class="ticker-wrap">
+    <div class="container">
+      <!-- TradingView Widget BEGIN: Ticker -->
+      <div class="tradingview-widget-container" style="height:74px;">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
+        {
+          "symbol": [
+            "FOREGROUND:TVC:DJI",
+            "FOREGROUND:SP:SPX",
+            "FOREGROUND:NASDAQ:NDX",
+            "FOREGROUND:TVC:NI225",
+            "FOREGROUND:HSI:HSI",
+            "FOREGROUND:SSE:000001",
+            "FOREGROUND:TVC:KOSPI",
+            "FOREGROUND:TVC:DEU40",
+            "FOREGROUND:TVC:UKX"
+          ],
+          "width": "100%",
+          "height": "74",
+          "colorTheme": "light",
+          "isTransparent": true,
+          "locale": "zh_TW"
+        }
+        </script>
+      </div>
+      <!-- TradingView Widget END -->
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <section class="hero-grid">
+        <article class="card">
+          <div class="card-header">
+            <h2>全球主要指數</h2>
+            <span>股票指數</span>
+          </div>
+          <div class="widget-box tall">
+            <!-- TradingView Widget BEGIN: Advanced Chart -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+              {
+                "symbol": "TVC:DJI",
+                "width": "100%",
+                "height": "100%",
+                "locale": "zh_TW",
+                "dateRange": "1M",
+                "colorTheme": "light",
+                "isTransparent": true,
+                "autosize": true,
+                "chart": "advanced"
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+
+        <article class="card" style="display:flex flex-direction:column;">
+          <div class="card-header">
+            <h2>七巨頭 & 半導體</h2>
+            <span>科技巨頭 / 半導體族群</span>
+          </div>
+          <div style="flex:1; display:grid; grid-template-rows:auto 1fr; height:640px;">
+            <!-- TradingView Widget BEGIN: Screener -->
+            <div class="tradingview-widget-container" style="height:100%;">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
+              {
+                "width": "100%",
+                "height": "100%",
+                "defaultColumn": "overview",
+                "defaultScreen": "most_capitalized",
+                "market": "stock",
+                "showToolbar": false,
+                "colorTheme": "light",
+                "isTransparent": true,
+                "locale": "zh_TW",
+                "symbolGroup": [
+                  {
+                    "name": "七巨頭",
+                    "symbols": [
+                      { "name": "NASDAQ:AAPL", "displayName": "Apple" },
+                      { "name": "NASDAQ:MSFT", "displayName": "Microsoft" },
+                      { "name": "NASDAQ:NVDA", "displayName": "NVIDIA" },
+                      { "name": "NASDAQ:GOOGL", "displayName": "Alphabet" },
+                      { "name": "NASDAQ:AMZN", "displayName": "Amazon" },
+                      { "name": "NASDAQ:META", "displayName": "Meta" },
+                      { "name": "NASDAQ:TSLA", "displayName": "Tesla" }
+                    ]
+                  },
+                  {
+                    "name": "重要半導體",
+                    "symbols": [
+                      { "name": "NASDAQ:AVGO", "displayName": "Broadcom" },
+                      { "name": "NASDAQ:AMD", "displayName": "AMD" },
+                      { "name": "NASDAQ:QCOM", "displayName": "Qualcomm" },
+                      { "name": "NASDAQ:INTC", "displayName": "Intel" },
+                      { "name": "NASDAQ:MU", "displayName": "Micron" },
+                      { "name": "NASDAQ:AMAT", "displayName": "Applied Materials" },
+                      { "name": "NASDAQ:LRCX", "displayName": "Lam Research" },
+                      { "name": "NASDAQ:ASML", "displayName": "ASML ADR" },
+                      { "name": "NYSE:TSM", "displayName": "TSMC ADR" },
+                      { "name": "NASDAQ:TXN", "displayName": "Texas Instruments" }
+                    ]
+                  }
+                ]
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+      </section>
+
+      <section class="grid-3" style="margin-top:18px;">
+        <article class="card">
+          <div class="card-header">
+            <h2>主要匯率</h2>
+            <span>Majors / Asia / Crosses</span>
+          </div>
+          <div class="widget-box mini" style="height:420px;">
+            <!-- TradingView Widget BEGIN: Market Quotes -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+              {
+                "title": "主要匯率",
+                "width": "100%",
+                "height": "100%",
+                "locale": "zh_TW",
+                "showSymbolLogo": true,
+                "isTransparent": true,
+                "colorTheme": "light",
+                "symbolsGroups": [
+                  {
+                    "name": "主要美元貨幣對",
+                    "symbols": [
+                      { "name": "FX:EURUSD", "displayName": "EUR/USD" },
+                      { "name": "FX:USDJPY", "displayName": "USD/JPY" },
+                      { "name": "FX:GBPUSD", "displayName": "GBP/USD" },
+                      { "name": "FX:AUDUSD", "displayName": "AUD/USD" },
+                      { "name": "FX:USDCAD", "displayName": "USD/CAD" },
+                      { "name": "FX:USDCHF", "displayName": "USD/CHF" },
+                      { "name": "FX:NZDUSD", "displayName": "NZD/USD" }
+                    ]
+                  },
+                  {
+                    "name": "亞洲與美元指數",
+                    "symbols": [
+                      { "name": "TVC:DXY", "displayName": "美元指數" },
+                      { "name": "FX:USDCNH", "displayName": "USD/CNH" },
+                      { "name": "FX:USDHKD", "displayName": "USD/HKD" },
+                      { "name": "FX_IDC:USDTWD", "displayName": "USD/TWD" },
+                      { "name": "FX_IDC:USDKRW", "displayName": "USD/KRW" },
+                      { "name": "FX_IDC:USDSGD", "displayName": "USD/SGD" }
+                    ]
+                  },
+                  {
+                    "name": "常用交叉匯率",
+                    "symbols": [
+                      { "name": "FX:EURJPY", "displayName": "EUR/JPY" },
+                      { "name": "FX:GBPJPY", "displayName": "GBP/JPY" },
+                      { "name": "FX:EURGBP", "displayName": "EUR/GBP" },
+                      { "name": "FX:AUDJPY", "displayName": "AUD/JPY" }
+                    ]
+                  }
+                ]
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>商品與能源</h2>
+            <span>能源 / 貴金屬 / 工業金屬</span>
+          </div>
+          <div class="widget-box mini" style="height:420px;">
+            <!-- TradingView Widget BEGIN: Market Quotes -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+              {
+                "title": "商品與能源",
+                "width": "100%",
+                "height": "100%",
+                "locale": "zh_TW",
+                "showSymbolLogo": true,
+                "isTransparent": true,
+                "colorTheme": "light",
+                "symbolsGroups": [
+                  {
+                    "name": "能源",
+                    "symbols": [
+                      { "name": "TVC:USOIL", "displayName": "WTI 原油" },
+                      { "name": "TVC:UKOIL", "displayName": "Brent 布倫特原油" },
+                      { "name": "NYMEX:NG1!", "displayName": "天然氣" },
+                      { "name": "NYMEX:RB1!", "displayName": "汽油期貨" },
+                      { "name": "NYMEX:HO1!", "displayName": "熱燃油期貨" }
+                    ]
+                  },
+                  {
+                    "name": "貴金屬",
+                    "symbols": [
+                      { "name": "TVC:GOLD", "displayName": "黃金" },
+                      { "name": "TVC:SILVER", "displayName": "白銀" },
+                      { "name": "NYMEX:PL1!", "displayName": "白金期貨" },
+                      { "name": "NYMEX:PA1!", "displayName": "鈀金期貨" }
+                    ]
+                  },
+                  {
+                    "name": "工業金屬",
+                    "symbols": [
+                      { "name": "COMEX:HG1!", "displayName": "銅期貨" },
+                      { "name": "CAPITALCOM:NICKEL", "displayName": "鎳" },
+                      { "name": "COMEX:ALI1!", "displayName": "鋁期貨" },
+                      { "name": "CAPITALCOM:ZINC", "displayName": "鋅" }
+                    ]
+                  }
+                ]
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>加密貨幣</h2>
+            <span>Crypto Majors</span>
+          </div>
+          <div class="widget-box mini" style="height:420px;">
+            <!-- TradingView Widget BEGIN: Market Quotes -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+              {
+                "title": "加密貨幣",
+                "width": "100%",
+                "height": "100%",
+                "locale": "zh_TW",
+                "showSymbolLogo": true,
+                "isTransparent": true,
+                "colorTheme": "light",
+                "symbolsGroups": [
+                  {
+                    "name": "主要加密貨幣",
+                    "symbols": [
+                      { "name": "CRYPTO:BTCUSD", "displayName": "Bitcoin BTC" },
+                      { "name": "CRYPTO:ETHUSD", "displayName": "Ethereum ETH" },
+                      { "name": "CRYPTO:BNBUSD", "displayName": "BNB" },
+                      { "name": "CRYPTO:SOLUSD", "displayName": "Solana SOL" },
+                      { "name": "CRYPTO:XRPUSD", "displayName": "XRP" },
+                      { "name": "CRYPTO:DOGEUSD", "displayName": "Dogecoin DOGE" },
+                      { "name": "CRYPTO:ADAUSD", "displayName": "Cardano ADA" },
+                      { "name": "CRYPTO:AVAXUSD", "displayName": "Avalanche AVAX" }
+                    ]
+                  }
+                ]
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+      </section>
+
+      <section class="grid-2" style="margin-top:18px;">
+        <article class="card">
+          <div class="card-header">
+            <h2>市場新聞</h2>
+            <span>TradingView Top Stories</span>
+          </div>
+          <div class="widget-box short">
+            <!-- TradingView Widget BEGIN: Timeline -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js" async>
+              {
+                "feedMode": "market",
+                "market": "stock",
+                "isTransparent": true,
+                "displayMode": "regular",
+                "width": "100%",
+                "height": "100%",
+                "colorTheme": "light",
+                "locale": "zh_TW"
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>美國市場熱圖</h2>
+            <span>S&P 500 板塊強弱</span>
+          </div>
+          <div class="widget-box short">
+            <!-- TradingView Widget BEGIN: Stock Heatmap -->
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js" async>
+              {
+                "exchanges": [],
+                "dataSource": "SPX500",
+                "grouping": "sector",
+                "blockSize": "market_cap_basic",
+                "blockColor": "change",
+                "locale": "zh_TW",
+                "symbolUrl": "",
+                "colorTheme": "light",
+                "hasTopBar": false,
+                "isDataSetEnabled": false,
+                "isZoomEnabled": true,
+                "hasSymbolTooltip": true,
+                "width": "100%",
+                "height": "100%"
+              }
+              </script>
+            </div>
+            <!-- TradingView Widget END -->
+          </div>
+        </article>
+      </section>
+
+      <section class="card" style="margin-top:18px;">
+        <div class="card-header">
+          <h2>本頁使用的主要 TradingView Symbols</h2>
+          <span>方便日後維護</span>
+        </div>
+        <table class="symbol-table">
+          <thead>
+            <tr>
+              <th>市場</th>
+              <th>Symbol</th>
+              <th>用途</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>道瓊工業</td><td><code>TVC:DJI</code></td><td>美國主要指數</td></tr>
+            <tr><td>S&P 500</td><td><code>SP:SPX</code></td><td>美國主要指數</td></tr>
+            <tr><td>Nasdaq 100</td><td><code>NASDAQ:NDX</code></td><td>美國科技指數</td></tr>
+            <tr><td>費城半導體</td><td><code>NASDAQ:SOX</code></td><td>半導體族群</td></tr>
+            <tr><td>日經 225</td><td><code>TVC:NI225</code></td><td>日本股市</td></tr>
+            <tr><td>韓國 KOSPI</td><td><code>TVC:KOSPI</code></td><td>韓國股市</td></tr>
+            <tr><td>英國 FTSE 100</td><td><code>TVC:UKX</code></td><td>英國股市</td></tr>
+            <tr><td>德國 DAX</td><td><code>TVC:DEU40</code></td><td>德國股市</td></tr>
+            <tr><td>香港恆生</td><td><code>HSI:HSI</code></td><td>香港股市</td></tr>
+            <tr><td>上海綜合</td><td><code>SSE:000001</code></td><td>中國 A 股</td></tr>
+            <tr><td>滬深 300</td><td><code>SSE:000300</code></td><td>中國大型股</td></tr>
+            <tr><td>台灣加權</td><td><code>INDEX:TAIEX</code></td><td>台灣股市</td></tr>
+            <tr><td>美元指數</td><td><code>TVC:DXY</code></td><td>外匯指標</td></tr>
+            <tr><td>黃金</td><td><code>TVC:GOLD</code></td><td>貴金屬</td></tr>
+            <tr><td>WTI 原油</td><td><code>TVC:USOIL</code></td><td>能源</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="note">
+        提醒：TradingView Widget 適合快速嵌入報價與圖表，但資料不能當作自己的 API 抓取或轉存。若未來要做自訂表格、會員功能、快取、排序或 API 輸出，建議再接 Twelve Data、FMP、Finnhub 等正式行情 API。
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      本頁為示範模板。行情、圖表與新聞由 TradingView Widgets 顯示；實際延遲、可用市場與授權條件以 TradingView 與各交易所規定為準。
+    </div>
+  </footer>
 </body>
 </html>
