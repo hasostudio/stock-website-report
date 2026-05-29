@@ -8,10 +8,18 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "keywords": ["stock", "report", "trading"],
+  "keywords": [
+    "stock",
+    "report",
+    "trading"
+  ],
   "author": "Haso Studio",
   "license": "ISC",
   "devDependencies": {
     "vite": "^8.0.14"
+  },
+  "dependencies": {
+    "i18next": "^26.3.0",
+    "i18next-browser-languagedetector": "^8.2.1"
   }
 }

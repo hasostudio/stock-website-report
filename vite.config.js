@@ -5,9 +5,12 @@ import localesPlugin from './plugins/seo-locales.js'
 
 const __dirname = fileURLToPath(new URL('.', import.meta.url))
 
-// Cloudflare Pages deployment — set base to '/' for lstock.org
+// base must match the GitHub Pages URL path:
+//   '/stock-website-report/' for GitHub Pages at hasostudio.github.io/stock-website-report/
+//   './' for relative paths (works everywhere — file://, surge, any static host)
+// When changing base, ensure dist/ is rebuilt before deploying.
 export default defineConfig({
-  base: '/',
+  base: './',
   plugins: [localesPlugin()],
   build: {
     outDir: 'dist',

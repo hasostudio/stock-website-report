@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "國際股市期貨總覽",
+    "description": "全球主要指數期貨報價與圖表 - 台灣、韓國、日本、美國期貨行情",
+    "disclaimer": "行情延遲 15 分鐘 · 僅供參考"
+  },
+  "nav": {
+    "futures": "期貨",
+    "spot": "現貨",
+    "forex": "外匯",
+    "crypto": "加密貨幣",
+    "news": "新聞"
+  },
+  "futures": {
+    "title": "期貨行情",
+    "subtitle": "主要交易所期貨報價",
+    "nasdaq": "納斯達克 E-mini",
+    "taiwan": "台灣加權指數",
+    "korea": "韓國 KOSPI",
+    "japan": "日經 225",
+    "hongkong": "香港恆生",
+    "china": "滬深 300"
+  },
+  "spot": {
+    "title": "現貨指數",
+    "us": "美國",
+    "asia": "亞洲",
+    "europe": "歐洲"
+  },
+  "forex": {
+    "title": "外匯",
+    "majors": "主要貨幣對",
+    "asia": "亞洲貨幣"
+  },
+  "crypto": {
+    "title": "加密貨幣",
+    "majors": "主要加密貨幣"
+  },
+  "language": {
+    "switch": "切換語言",
+    "zh-TW": "繁體中文（台灣）",
+    "zh-HK": "繁體中文（香港）",
+    "zh-CN": "簡體中文",
+    "ko": "한국어",
+    "ja": "日本語"
+  },
+  "footer": {
+    "disclaimer": "本頁為示範模板。行情、圖表與新聞由 TradingView Widgets 顯示；實際延遲、可用市場與授權條件以 TradingView 與各交易所規定為準。"
+  }
+}

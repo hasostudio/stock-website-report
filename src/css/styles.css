@@ -182,6 +182,200 @@ footer {
   border-top: 1px solid var(--line);
 }
 
+/* Header Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Language Switcher */
+.language-switcher {
+  position: relative;
+  display: inline-block;
+  z-index: 1000;
+}
+
+.language-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.language-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.language-btn .arrow {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.language-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  min-width: 140px;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: transparent;
+  color: #333;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.language-option:hover {
+  background: #f5f5f5;
+}
+
+.language-option.active {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+/* Futures Section */
+.futures-section {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  padding: 32px 0 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.futures-section h2 {
+  color: #fff;
+  font-size: 22px;
+  margin: 0 0 24px;
+  letter-spacing: -0.02em;
+}
+
+.futures-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.futures-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.futures-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.futures-card.featured {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.futures-card.featured .futures-widget {
+  height: 400px;
+}
+
+.futures-header {
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.futures-header h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.futures-country {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.futures-widget {
+  height: 100%;
+  width: 100%;
+}
+
+.futures-widget .tradingview-widget-container,
+.futures-widget .tradingview-widget-container__widget {
+  height: 100%;
+}
+
+/* Futures iframe grid in 焦點圖表 */
+.futures-iframe-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  height: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.futures-iframe-item {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 150px;
+  box-sizing: border-box;
+}
+
+.futures-iframe-item iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  border: none;
+}
+
+@media (max-width: 1200px) {
+  .futures-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .futures-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .futures-card.featured {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+  
+  .futures-card.featured .futures-widget {
+    height: 280px;
+  }
+}
+
 @media (max-width: 980px) {
   .hero-grid,
   .grid-2,

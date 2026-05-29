@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "국제 주식 선물 개요",
+    "description": "글로벌 주요 지수 선물 시세 및 차트 - 대만, 한국, 일본, 미국 선물 시장",
+    "disclaimer": "시세 지연 15분 · 참고용"
+  },
+  "nav": {
+    "futures": "선물",
+    "spot": "현물",
+    "forex": "외화",
+    "crypto": "암호화폐",
+    "news": "뉴스"
+  },
+  "futures": {
+    "title": "선물 시세",
+    "subtitle": "주요 거래소 선물 시세",
+    "nasdaq": "나스닥 E-mini",
+    "taiwan": "대만 가중지수",
+    "korea": "한국 KOSPI",
+    "japan": "니케이 225",
+    "hongkong": "홍콩 항생지수",
+    "china": "CSI 300"
+  },
+  "spot": {
+    "title": "현물 지수",
+    "us": "미국",
+    "asia": "아시아",
+    "europe": "유럽"
+  },
+  "forex": {
+    "title": "외화",
+    "majors": "主要 통화쌍",
+    "asia": "아시아 통화"
+  },
+  "crypto": {
+    "title": "암호화폐",
+    "majors": "주요 암호화폐"
+  },
+  "language": {
+    "switch": "언어 변경",
+    "zh-TW": "繁體中文（대만）",
+    "zh-HK": "繁체中文（홍콩）",
+    "zh-CN": "简体中文",
+    "ko": "한국어",
+    "ja": "日本語"
+  },
+  "footer": {
+    "disclaimer": "본 페이지는 데모 템플릿입니다. 시세, 차트 및 뉴스는 TradingView Widgets에서 제공됩니다. 실제 지연, 이용 가능한 시장 및 라이선스 조건은 TradingView 및 각 거래소 규정을 따릅니다."
+  }
+}

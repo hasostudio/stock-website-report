@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "国際株式先物概要",
+    "description": "グローバル主要指数先物価格とチャート - 台湾、韓国、日本、アメリカ先物市場",
+    "disclaimer": "価格遅延15分 · 参考用"
+  },
+  "nav": {
+    "futures": "先物",
+    "spot": "現物",
+    "forex": "為替",
+    "crypto": "暗号通貨",
+    "news": "ニュース"
+  },
+  "futures": {
+    "title": "先物行情",
+    "subtitle": "主要取引所の先物価格",
+    "nasdaq": "NASDAQ E-mini",
+    "taiwan": "台湾加重指数",
+    "korea": "韓国 KOSPI",
+    "japan": "、日経225",
+    "hongkong": "香港 Hang Seng",
+    "china": "CSI 300"
+  },
+  "spot": {
+    "title": "現物指数",
+    "us": "アメリカ",
+    "asia": "アジア",
+    "europe": "ヨーロッパ"
+  },
+  "forex": {
+    "title": "為替",
+    "majors": "主要通貨ペア",
+    "asia": "アジア通貨"
+  },
+  "crypto": {
+    "title": "暗号通貨",
+    "majors": "主要暗号通貨"
+  },
+  "language": {
+    "switch": "言語切替",
+    "zh-TW": "繁体中文（台湾）",
+    "zh-HK": "繁体中文（香港）",
+    "zh-CN": "简体中文",
+    "ko": "한국어",
+    "ja": "日本語"
+  },
+  "footer": {
+    "disclaimer": "本页はデモテンプレートです。価格、チャート、ニュースはTradingView Widgetsより提供されます。実際の遅延、利用可能な市場、ライセンス条件はTradingView及各取引所の規定に従ってください。"
+  }
+}

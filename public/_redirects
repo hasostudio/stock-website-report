@@ -1,0 +1,4 @@
+# Cloudflare Pages SPA redirect - serve index.html for all routes
+# This enables client-side routing for the SPA
+
+/*    /index.html   200

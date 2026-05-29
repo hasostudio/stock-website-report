@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "国际股市期货总览",
+    "description": "全球主要指数期货报价与图表 - 台湾、韩国、日本、美国期货行情",
+    "disclaimer": "行情延迟 15 分钟 · 仅供参考"
+  },
+  "nav": {
+    "futures": "期货",
+    "spot": "现货",
+    "forex": "外汇",
+    "crypto": "加密货币",
+    "news": "新闻"
+  },
+  "futures": {
+    "title": "期货行情",
+    "subtitle": "主要交易所期货报价",
+    "nasdaq": "纳斯达克 E-mini",
+    "taiwan": "台湾加权指数",
+    "korea": "韩国 KOSPI",
+    "japan": "日经 225",
+    "hongkong": "香港恒生",
+    "china": "沪深 300"
+  },
+  "spot": {
+    "title": "现货指数",
+    "us": "美国",
+    "asia": "亚洲",
+    "europe": "欧洲"
+  },
+  "forex": {
+    "title": "外汇",
+    "majors": "主要货币对",
+    "asia": "亚洲货币"
+  },
+  "crypto": {
+    "title": "加密货币",
+    "majors": "主要加密货币"
+  },
+  "language": {
+    "switch": "切换语言",
+    "zh-TW": "繁体中文（台湾）",
+    "zh-HK": "繁体中文（香港）",
+    "zh-CN": "简体中文",
+    "ko": "한국어",
+    "ja": "日本語"
+  },
+  "footer": {
+    "disclaimer": "本页为示范模板。行情、图表与新闻由 TradingView Widgets 显示；实际延迟、可得市场与授权条件以 TradingView 与各交易所规定为准。"
+  }
+}
