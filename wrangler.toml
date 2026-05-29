@@ -1,0 +1,7 @@
+name = "stock-website-report"
+compatibility_date = "2025-01-09"
+
+# Cloudflare Pages (via GitHub Actions, not wrangler.toml)
+# See .github/workflows/cloudflare-pages.yml
+#
+# wrangler.toml reference: https://developers.cloudflare.com/pages/platform/build-configuration
